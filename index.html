@@ -7,52 +7,57 @@
     <title>Happy New Year 2027 Wish Maker</title>
     <meta
       name="description"
-      content="Send a personalized Happy New Year 2027 wish with glitter chaos, parody 2018 pop-up ads, canvas fireworks, and shareable links."
+      content="Send a personalized Happy New Year 2027 wish with glitter chaos, midnight countdown, 2027 fortune, parody 2018 pop-up ads, fireworks, and shareable wish cards."
     />
     <meta property="og:title" content="Happy New Year 2027 Wish Maker" />
     <meta
       property="og:description"
-      content="Send a personalized Happy New Year 2027 wish with glitter chaos, parody 2018 pop-up ads, canvas fireworks, and shareable links."
+      content="Send a personalized Happy New Year 2027 wish with glitter chaos, midnight countdown, 2027 fortune, parody 2018 pop-up ads, fireworks, and shareable wish cards."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <style>
       :root {
         --bg-deep: #040512;
-        --bg-mid: #0c0e2b;
-        --bg-glow: #1b1140;
+        --bg-mid: #0b0d28;
         --page-bg:
-          radial-gradient(ellipse 90% 65% at 50% 18%, rgba(79, 46, 168, 0.34), transparent 62%),
-          radial-gradient(ellipse 65% 50% at 15% 88%, rgba(14, 116, 180, 0.22), transparent 60%),
-          radial-gradient(ellipse 65% 50% at 88% 82%, rgba(190, 24, 128, 0.2), transparent 60%),
-          linear-gradient(180deg, #03040f 0%, #090b24 55%, #040512 100%);
-        --card-bg: rgba(11, 14, 36, 0.78);
-        --card-border: rgba(255, 255, 255, 0.18);
+          radial-gradient(ellipse 85% 58% at 50% 14%, rgba(99, 56, 204, 0.34), transparent 62%),
+          radial-gradient(ellipse 58% 46% at 14% 88%, rgba(14, 116, 180, 0.22), transparent 60%),
+          radial-gradient(ellipse 58% 46% at 88% 82%, rgba(219, 39, 119, 0.2), transparent 60%),
+          linear-gradient(180deg, #03040f 0%, #090b22 54%, #040512 100%);
+        --card-bg: rgba(10, 13, 34, 0.82);
+        --card-border: rgba(255, 255, 255, 0.16);
         --card-crest: linear-gradient(90deg, #ff5ec4, #fde047, #5effa3, #38e8ff, #a78bfa, #ff5ec4);
         --card-crest-size: 200% 100%;
-        --card-radius: 26px;
+        --card-radius: 28px;
         --text-main: #f8fafc;
         --text-muted: #cbd5e1;
         --eyebrow-color: #fde047;
         --focus-ring: #fde047;
+        --pill-bg: rgba(255, 255, 255, 0.06);
+        --pill-border: rgba(253, 224, 71, 0.34);
+        --countdown-digit: #fef08a;
         --marquee-bg: linear-gradient(90deg, #3b0764, #831843, #1e3a8a, #065f46, #3b0764);
-        --marquee-border: rgba(253, 224, 71, 0.72);
+        --marquee-border: rgba(253, 224, 71, 0.7);
         --marquee-text: #fef08a;
-        --marquee-shadow: 1px 1px 0 #000, 0 0 8px rgba(255, 94, 196, 0.8);
+        --marquee-shadow: 1px 1px 0 #000, 0 0 8px rgba(255, 94, 196, 0.75);
         --marquee-font: var(--font-cringe);
         --btn-grad: linear-gradient(95deg, #fde047 0%, #ff8bd1 50%, #6ef3ff 100%);
         --btn-text: #090616;
-        --btn-glow-a: rgba(255, 94, 196, 0.42);
-        --btn-glow-b: rgba(253, 224, 71, 0.35);
+        --btn-glow-a: rgba(255, 94, 196, 0.38);
+        --btn-glow-b: rgba(253, 224, 71, 0.32);
         --glitter-grad: linear-gradient(
           100deg,
           #fde047 0%,
           #ff75ca 26%,
-          #fff5a5 50%,
+          #fff7b8 50%,
           #5ceeff 74%,
           #fde047 100%
         );
-        --glitter-shadow: rgba(255, 133, 208, 0.38);
+        --glitter-shadow: rgba(255, 133, 208, 0.34);
+        --fortune-bg: linear-gradient(135deg, rgba(253, 224, 71, 0.14), rgba(255, 94, 196, 0.16));
+        --fortune-border: rgba(253, 224, 71, 0.45);
+        --fortune-text: #fef9c3;
         --counter-text: #4ade80;
         --counter-glow: rgba(74, 222, 128, 0.65);
         --counter-bg: #041b0c;
@@ -60,47 +65,50 @@
         --toast-bg: rgba(15, 23, 42, 0.96);
         --toast-border: #fde047;
         --toast-text: #fef9c3;
-        --switcher-bg: rgba(11, 14, 36, 0.74);
-        --switcher-border: rgba(255, 255, 255, 0.18);
+        --switcher-bg: rgba(10, 13, 34, 0.78);
+        --switcher-border: rgba(255, 255, 255, 0.16);
         --switcher-active-bg: linear-gradient(95deg, #fde047, #ff8bd1);
         --switcher-active-text: #090616;
-        --share-bg: linear-gradient(135deg, rgba(253, 224, 71, 0.22), rgba(255, 94, 196, 0.24));
-        --share-border: rgba(253, 224, 71, 0.65);
+        --share-bg: linear-gradient(135deg, rgba(253, 224, 71, 0.28), rgba(255, 94, 196, 0.28));
+        --share-border: rgba(253, 224, 71, 0.82);
         --share-text: #fef9c3;
         --font-display: "Trebuchet MS", "Avenir Next", "Segoe UI", system-ui, sans-serif;
         --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
         --font-quote: Georgia, "Times New Roman", serif;
         --font-cringe: "Comic Sans MS", "Chalkboard SE", "Marker Felt", cursive, sans-serif;
         --font-mono: ui-monospace, "Cascadia Code", "Courier New", monospace;
-        --shadow-card: 0 28px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+        --shadow-card: 0 30px 90px rgba(0, 0, 0, 0.66), 0 0 0 1px rgba(255, 255, 255, 0.06);
       }
 
-      /* Y2K Cyber Theme (2000 Millennium Chrome, Electric Cyan & Acid Lime) */
+      /* Y2K Cyber Theme */
       html[data-theme="y2k"] {
         --bg-deep: #020b14;
         --bg-mid: #052033;
         --page-bg:
-          linear-gradient(rgba(56, 232, 255, 0.06) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(56, 232, 255, 0.06) 1px, transparent 1px),
-          radial-gradient(ellipse 85% 60% at 50% 16%, rgba(14, 165, 233, 0.34), transparent 62%),
-          radial-gradient(ellipse 65% 48% at 12% 85%, rgba(163, 230, 53, 0.16), transparent 60%),
-          radial-gradient(ellipse 60% 45% at 88% 82%, rgba(56, 189, 248, 0.22), transparent 60%),
+          linear-gradient(rgba(56, 232, 255, 0.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(56, 232, 255, 0.055) 1px, transparent 1px),
+          radial-gradient(ellipse 85% 58% at 50% 14%, rgba(14, 165, 233, 0.34), transparent 62%),
+          radial-gradient(ellipse 62% 46% at 12% 85%, rgba(163, 230, 53, 0.16), transparent 60%),
+          radial-gradient(ellipse 58% 44% at 88% 82%, rgba(56, 189, 248, 0.22), transparent 60%),
           linear-gradient(180deg, #020912 0%, #051c2c 55%, #020b14 100%);
-        --card-bg: rgba(4, 22, 36, 0.8);
-        --card-border: rgba(125, 249, 255, 0.34);
+        --card-bg: rgba(4, 22, 36, 0.84);
+        --card-border: rgba(125, 249, 255, 0.32);
         --card-crest: linear-gradient(90deg, #e2e8f0, #38e8ff, #a3e635, #cbd5e1, #38e8ff, #e2e8f0);
-        --card-radius: 16px;
+        --card-radius: 18px;
         --eyebrow-color: #67f3ff;
         --focus-ring: #38e8ff;
+        --pill-bg: rgba(14, 165, 233, 0.12);
+        --pill-border: rgba(103, 243, 255, 0.45);
+        --countdown-digit: #bef264;
         --marquee-bg: linear-gradient(90deg, #0f172a, #0e7490, #334155, #0e7490, #0f172a);
         --marquee-border: rgba(103, 243, 255, 0.85);
         --marquee-text: #e0f2fe;
-        --marquee-shadow: 0 0 10px rgba(56, 232, 255, 0.9);
+        --marquee-shadow: 0 0 10px rgba(56, 232, 255, 0.85);
         --marquee-font: var(--font-mono);
         --btn-grad: linear-gradient(95deg, #e2e8f0 0%, #38e8ff 46%, #a3e635 100%);
         --btn-text: #04101a;
-        --btn-glow-a: rgba(56, 232, 255, 0.45);
-        --btn-glow-b: rgba(163, 230, 53, 0.35);
+        --btn-glow-a: rgba(56, 232, 255, 0.42);
+        --btn-glow-b: rgba(163, 230, 53, 0.32);
         --glitter-grad: linear-gradient(
           100deg,
           #f8fafc 0%,
@@ -109,7 +117,10 @@
           #bef264 74%,
           #f8fafc 100%
         );
-        --glitter-shadow: rgba(56, 232, 255, 0.42);
+        --glitter-shadow: rgba(56, 232, 255, 0.38);
+        --fortune-bg: linear-gradient(135deg, rgba(56, 232, 255, 0.13), rgba(163, 230, 53, 0.13));
+        --fortune-border: rgba(103, 243, 255, 0.45);
+        --fortune-text: #e0f2fe;
         --counter-text: #38e8ff;
         --counter-glow: rgba(56, 232, 255, 0.72);
         --counter-bg: #031522;
@@ -117,27 +128,27 @@
         --toast-bg: rgba(4, 22, 36, 0.96);
         --toast-border: #38e8ff;
         --toast-text: #e0f2fe;
-        --switcher-bg: rgba(4, 22, 36, 0.8);
-        --switcher-border: rgba(125, 249, 255, 0.32);
+        --switcher-bg: rgba(4, 22, 36, 0.82);
+        --switcher-border: rgba(125, 249, 255, 0.3);
         --switcher-active-bg: linear-gradient(95deg, #38e8ff, #a3e635);
         --switcher-active-text: #04101a;
-        --share-bg: linear-gradient(135deg, rgba(56, 232, 255, 0.2), rgba(163, 230, 53, 0.2));
-        --share-border: rgba(103, 243, 255, 0.7);
+        --share-bg: linear-gradient(135deg, rgba(56, 232, 255, 0.22), rgba(163, 230, 53, 0.2));
+        --share-border: rgba(103, 243, 255, 0.72);
         --share-text: #e0f2fe;
-        --shadow-card: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 28px rgba(56, 232, 255, 0.14);
+        --shadow-card: 0 30px 90px rgba(0, 0, 0, 0.74), 0 0 28px rgba(56, 232, 255, 0.12);
       }
 
-      /* MySpace Emo Theme (2006 Black, Hot Magenta, Crimson & Checkerboard) */
+      /* MySpace Emo Theme */
       html[data-theme="emo"] {
         --bg-deep: #070308;
         --bg-mid: #160612;
         --page-bg:
-          radial-gradient(ellipse 85% 58% at 50% 18%, rgba(190, 18, 92, 0.32), transparent 60%),
+          radial-gradient(ellipse 85% 58% at 50% 16%, rgba(190, 18, 92, 0.32), transparent 60%),
           radial-gradient(ellipse 60% 45% at 15% 88%, rgba(136, 19, 55, 0.28), transparent 60%),
           radial-gradient(ellipse 60% 45% at 88% 82%, rgba(107, 33, 168, 0.24), transparent 60%),
           linear-gradient(180deg, #050206 0%, #140511 55%, #070308 100%);
-        --card-bg: rgba(12, 5, 14, 0.86);
-        --card-border: rgba(255, 79, 163, 0.48);
+        --card-bg: rgba(12, 5, 14, 0.88);
+        --card-border: rgba(255, 79, 163, 0.45);
         --card-crest: repeating-linear-gradient(
           90deg,
           #ff2d92 0px,
@@ -146,18 +157,21 @@
           #0f0510 28px
         );
         --card-crest-size: 28px 100%;
-        --card-radius: 12px;
+        --card-radius: 14px;
         --eyebrow-color: #ff69b4;
         --focus-ring: #ff4fa3;
+        --pill-bg: rgba(255, 45, 146, 0.12);
+        --pill-border: rgba(255, 79, 163, 0.52);
+        --countdown-digit: #ff7cc0;
         --marquee-bg: #0b040c;
         --marquee-border: #ff2d92;
         --marquee-text: #ff7cc0;
-        --marquee-shadow: 0 0 10px rgba(255, 45, 146, 0.85);
+        --marquee-shadow: 0 0 10px rgba(255, 45, 146, 0.8);
         --marquee-font: var(--font-display);
         --btn-grad: linear-gradient(95deg, #ff2d92 0%, #e11d48 52%, #a855f7 100%);
         --btn-text: #fff;
-        --btn-glow-a: rgba(255, 45, 146, 0.5);
-        --btn-glow-b: rgba(168, 85, 247, 0.38);
+        --btn-glow-a: rgba(255, 45, 146, 0.46);
+        --btn-glow-b: rgba(168, 85, 247, 0.34);
         --glitter-grad: linear-gradient(
           100deg,
           #ffffff 0%,
@@ -166,7 +180,10 @@
           #e9d5ff 78%,
           #ffffff 100%
         );
-        --glitter-shadow: rgba(255, 45, 146, 0.48);
+        --glitter-shadow: rgba(255, 45, 146, 0.42);
+        --fortune-bg: linear-gradient(135deg, rgba(255, 45, 146, 0.16), rgba(168, 85, 247, 0.16));
+        --fortune-border: rgba(255, 79, 163, 0.52);
+        --fortune-text: #ffe4f1;
         --counter-text: #ff5ca8;
         --counter-glow: rgba(255, 45, 146, 0.72);
         --counter-bg: #170511;
@@ -174,14 +191,14 @@
         --toast-bg: rgba(15, 5, 16, 0.97);
         --toast-border: #ff2d92;
         --toast-text: #ffe4f1;
-        --switcher-bg: rgba(14, 5, 15, 0.84);
-        --switcher-border: rgba(255, 79, 163, 0.45);
+        --switcher-bg: rgba(14, 5, 15, 0.86);
+        --switcher-border: rgba(255, 79, 163, 0.42);
         --switcher-active-bg: linear-gradient(95deg, #ff2d92, #be185d);
         --switcher-active-text: #fff;
-        --share-bg: linear-gradient(135deg, rgba(255, 45, 146, 0.24), rgba(168, 85, 247, 0.24));
+        --share-bg: linear-gradient(135deg, rgba(255, 45, 146, 0.26), rgba(168, 85, 247, 0.24));
         --share-border: rgba(255, 79, 163, 0.72);
         --share-text: #ffe4f1;
-        --shadow-card: 0 28px 80px rgba(0, 0, 0, 0.8), 0 0 26px rgba(255, 45, 146, 0.16);
+        --shadow-card: 0 30px 90px rgba(0, 0, 0, 0.82), 0 0 26px rgba(255, 45, 146, 0.14);
       }
 
       *,
@@ -235,8 +252,8 @@
         overflow: hidden;
         background: var(--marquee-bg);
         border-bottom: 2px solid var(--marquee-border);
-        box-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
-        padding: 7px 0;
+        box-shadow: 0 3px 16px rgba(0, 0, 0, 0.32);
+        padding: 6px 0;
         user-select: none;
       }
 
@@ -245,7 +262,7 @@
         width: max-content;
         gap: 2.5rem;
         will-change: transform;
-        animation: marquee-scroll 26s linear infinite;
+        animation: marquee-scroll 28s linear infinite;
       }
 
       .marquee-bar:hover .marquee-track {
@@ -254,7 +271,7 @@
 
       .marquee-item {
         font-family: var(--marquee-font);
-        font-size: 0.85rem;
+        font-size: 0.82rem;
         font-weight: 700;
         letter-spacing: 0.04em;
         color: var(--marquee-text);
@@ -264,10 +281,10 @@
 
       @keyframes marquee-scroll {
         from {
-          transform: translateX(0);
+          transform: translate3d(0, 0, 0);
         }
         to {
-          transform: translateX(-50%);
+          transform: translate3d(-50%, 0, 0);
         }
       }
 
@@ -283,29 +300,29 @@
       .badge-blink {
         position: fixed;
         font-family: var(--font-display);
-        font-size: 0.72rem;
+        font-size: 0.7rem;
         font-weight: 800;
         letter-spacing: 0.06em;
-        padding: 5px 10px;
+        padding: 4px 10px;
         border-radius: 6px;
         text-transform: uppercase;
         border: 2px dashed #fff;
-        box-shadow: 0 0 14px rgba(255, 255, 255, 0.3);
+        box-shadow: 0 0 12px rgba(255, 255, 255, 0.25);
         white-space: nowrap;
-        animation: retro-blink 1.4s steps(2, start) infinite;
+        animation: retro-blink 1.5s steps(2, start) infinite;
       }
 
       .badge-new {
-        top: 52px;
-        left: 14px;
+        top: 50px;
+        left: 16px;
         background: #db2777;
         color: #fff;
-        transform: rotate(-6deg);
+        transform: rotate(-5deg);
       }
 
       .badge-hd {
-        top: 52px;
-        right: 14px;
+        top: 50px;
+        right: 16px;
         background: #0284c7;
         color: #fef08a;
         border-color: #fde047;
@@ -314,8 +331,8 @@
       }
 
       .badge-hot {
-        bottom: 62px;
-        left: 24px;
+        bottom: 60px;
+        left: 20px;
         background: linear-gradient(135deg, #f97316, #dc2626);
         color: #fff;
         border-color: #fde047;
@@ -324,8 +341,8 @@
       }
 
       .badge-verified {
-        bottom: 62px;
-        right: 24px;
+        bottom: 60px;
+        right: 20px;
         background: #047857;
         color: #ecfdf5;
         border-color: #6ee7b7;
@@ -333,12 +350,11 @@
         animation-delay: 0.8s;
       }
 
-      /* Y2K Cyber badges */
       html[data-theme="y2k"] .badge-blink {
         border-style: solid;
         border-radius: 3px;
         font-family: var(--font-mono);
-        box-shadow: 0 0 12px rgba(56, 232, 255, 0.45);
+        box-shadow: 0 0 12px rgba(56, 232, 255, 0.4);
       }
       html[data-theme="y2k"] .badge-new {
         background: linear-gradient(135deg, #0ea5e9, #1d4ed8);
@@ -361,7 +377,6 @@
         color: #67f3ff;
       }
 
-      /* MySpace Emo badges */
       html[data-theme="emo"] .badge-blink {
         border-style: solid;
         border-radius: 2px;
@@ -392,12 +407,10 @@
         0%,
         49% {
           opacity: 1;
-          filter: brightness(1.08);
         }
         50%,
         100% {
           opacity: 0.72;
-          filter: brightness(0.92);
         }
       }
 
@@ -405,38 +418,37 @@
         position: fixed;
         display: inline-block;
         line-height: 1;
-        filter: drop-shadow(0 0 8px rgba(253, 224, 71, 0.85));
-        animation: star-spin 7s linear infinite;
+        animation: star-spin 7.5s linear infinite;
       }
 
       .star-1 {
-        top: 98px;
-        left: 248px;
-        font-size: 1.55rem;
+        top: 102px;
+        left: 256px;
+        font-size: 1.5rem;
         color: #fde047;
       }
 
       .star-2 {
-        top: 108px;
-        right: 252px;
-        font-size: 1.4rem;
+        top: 112px;
+        right: 256px;
+        font-size: 1.35rem;
         color: #67e8f9;
         animation-direction: reverse;
-        animation-duration: 5.5s;
+        animation-duration: 5.8s;
       }
 
       .star-3 {
-        bottom: 112px;
-        left: 262px;
-        font-size: 1.3rem;
+        bottom: 118px;
+        left: 264px;
+        font-size: 1.25rem;
         color: #f472b6;
-        animation-duration: 6.2s;
+        animation-duration: 6.4s;
       }
 
       .star-4 {
-        bottom: 110px;
-        right: 258px;
-        font-size: 1.6rem;
+        bottom: 116px;
+        right: 264px;
+        font-size: 1.55rem;
         color: #86efac;
         animation-direction: reverse;
       }
@@ -446,7 +458,7 @@
           transform: rotate(0deg) scale(1);
         }
         50% {
-          transform: rotate(180deg) scale(1.18);
+          transform: rotate(180deg) scale(1.16);
         }
         to {
           transform: rotate(360deg) scale(1);
@@ -455,43 +467,42 @@
 
       .bounce-emoji {
         position: fixed;
-        font-size: 1.75rem;
+        font-size: 1.7rem;
         line-height: 1;
-        filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
-        animation: emoji-bounce 2.4s ease-in-out infinite;
+        animation: emoji-bounce 2.6s ease-in-out infinite;
       }
 
       .em-1 {
-        top: 22%;
-        left: 238px;
+        top: 26%;
+        left: 252px;
         animation-delay: 0s;
       }
 
       .em-2 {
         top: 28%;
-        right: 240px;
+        right: 252px;
         animation-delay: 0.45s;
       }
 
       .em-3 {
         bottom: 24%;
-        left: 244px;
+        left: 256px;
         animation-delay: 0.9s;
       }
 
       .em-4 {
         bottom: 22%;
-        right: 242px;
+        right: 256px;
         animation-delay: 1.35s;
       }
 
       @keyframes emoji-bounce {
         0%,
         100% {
-          transform: translateY(0) rotate(-6deg);
+          transform: translate3d(0, 0, 0) rotate(-6deg);
         }
         50% {
-          transform: translateY(-13px) rotate(6deg);
+          transform: translate3d(0, -11px, 0) rotate(6deg);
         }
       }
 
@@ -504,23 +515,23 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        padding: 20px 16px 24px;
-        gap: 20px;
+        padding: 18px 16px 22px;
+        gap: 16px;
       }
 
-      /* Compact mobile ribbon for flair (desktop uses edge rails) */
+      /* Compact mobile ribbon for flair */
       .mobile-flair-row {
         display: none;
         align-items: center;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 8px 12px;
+        gap: 8px 10px;
         max-width: 100%;
       }
 
       .mini-sticker {
         font-family: var(--font-display);
-        font-size: 0.68rem;
+        font-size: 0.66rem;
         font-weight: 800;
         letter-spacing: 0.05em;
         padding: 3px 8px;
@@ -570,11 +581,11 @@
 
       .mini-bounce {
         display: inline-block;
-        font-size: 1.25rem;
-        animation: emoji-bounce 2.4s ease-in-out infinite;
+        font-size: 1.2rem;
+        animation: emoji-bounce 2.6s ease-in-out infinite;
       }
 
-      /* Compact retro theme switcher & audio controls row above the glass card */
+      /* Top controls row above the card */
       .top-controls-row {
         position: relative;
         z-index: 13;
@@ -592,27 +603,33 @@
         z-index: 13;
         display: inline-flex;
         align-items: center;
-        gap: 4px;
+        gap: 3px;
         padding: 4px;
         max-width: 100%;
         background: var(--switcher-bg);
-        backdrop-filter: blur(14px);
-        -webkit-backdrop-filter: blur(14px);
         border: 1px solid var(--switcher-border);
         border-radius: 999px;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+      }
+
+      @supports (backdrop-filter: blur(12px)) {
+        .theme-switcher,
+        .audio-controls {
+          backdrop-filter: blur(12px);
+          -webkit-backdrop-filter: blur(12px);
+        }
       }
 
       .theme-btn,
       .audio-btn {
-        min-height: 36px;
-        padding: 6px 13px;
+        min-height: 34px;
+        padding: 6px 12px;
         border: 0;
         border-radius: 999px;
         background: transparent;
         color: #e2e8f0;
         font-family: var(--font-display);
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         font-weight: 700;
         letter-spacing: 0.01em;
         white-space: nowrap;
@@ -640,7 +657,8 @@
       }
 
       .theme-btn:focus-visible,
-      .audio-btn:focus-visible {
+      .audio-btn:focus-visible,
+      .btn-fortune:focus-visible {
         outline: 3px solid var(--focus-ring);
         outline-offset: 2px;
       }
@@ -659,11 +677,11 @@
         border-radius: 6px;
       }
 
-      /* Clean, elegant central glassmorphism stage */
+      /* Clean, aesthetic central glassmorphism stage */
       .center-stage {
         position: relative;
         width: 100%;
-        max-width: 540px;
+        max-width: 520px;
         z-index: 12;
       }
 
@@ -671,18 +689,22 @@
         position: relative;
         isolation: isolate;
         background: var(--card-bg);
-        backdrop-filter: blur(18px);
-        -webkit-backdrop-filter: blur(18px);
         border: 1px solid var(--card-border);
         border-radius: var(--card-radius);
-        padding: 36px 28px 32px;
+        padding: 32px 26px 28px;
         box-shadow: var(--shadow-card);
         text-align: center;
         overflow: hidden;
         transition: border-radius 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
       }
 
-      /* Thin iridescent rainbow crest bar at top of glass card */
+      @supports (backdrop-filter: blur(16px)) {
+        .glass-card {
+          backdrop-filter: blur(16px);
+          -webkit-backdrop-filter: blur(16px);
+        }
+      }
+
       .glass-card::before {
         content: "";
         position: absolute;
@@ -709,9 +731,55 @@
         }
       }
 
+      /* Midnight countdown strip (local time) */
+      .countdown-strip {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px 10px;
+        margin: 0 auto 18px;
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: var(--pill-bg);
+        border: 1px solid var(--pill-border);
+        max-width: 100%;
+      }
+
+      html[data-theme="y2k"] .countdown-strip {
+        border-radius: 8px;
+      }
+
+      html[data-theme="emo"] .countdown-strip {
+        border-radius: 6px;
+      }
+
+      .countdown-label {
+        font-family: var(--font-display);
+        font-size: 0.72rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--eyebrow-color);
+      }
+
+      .countdown-time {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-size: 0.96rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        color: var(--countdown-digit);
+      }
+
+      .countdown-strip.is-midnight {
+        background: linear-gradient(90deg, rgba(253, 224, 71, 0.24), rgba(255, 94, 196, 0.24));
+        border-color: var(--eyebrow-color);
+      }
+
       .eyebrow {
-        margin: 0 0 10px;
-        font-size: 0.78rem;
+        margin: 0 0 8px;
+        font-size: 0.74rem;
         font-weight: 700;
         letter-spacing: 0.16em;
         text-transform: uppercase;
@@ -723,7 +791,7 @@
         margin: 0;
         font-family: var(--font-display);
         font-weight: 900;
-        line-height: 1.08;
+        line-height: 1.06;
         letter-spacing: -0.02em;
         text-wrap: balance;
         background-image:
@@ -735,7 +803,6 @@
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
-        filter: drop-shadow(0 3px 16px var(--glitter-shadow));
         animation: glitter-shimmer 5.2s linear infinite;
       }
 
@@ -749,13 +816,13 @@
       }
 
       .hero-title {
-        font-size: clamp(2.3rem, 7vw, 3.6rem);
+        font-size: clamp(2.35rem, 7.2vw, 3.6rem);
       }
 
       .hero-subtitle {
-        margin: 14px auto 26px;
-        max-width: 38ch;
-        font-size: 1rem;
+        margin: 12px auto 22px;
+        max-width: 36ch;
+        font-size: 0.98rem;
         line-height: 1.55;
         color: var(--text-muted);
       }
@@ -763,8 +830,8 @@
       /* Screen transitions */
       .screen {
         transition:
-          opacity 0.36s cubic-bezier(0.16, 1, 0.3, 1),
-          transform 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+          opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
       }
 
       .screen[hidden] {
@@ -773,14 +840,14 @@
 
       .screen.is-entering {
         opacity: 0;
-        transform: translateY(14px) scale(0.985);
+        transform: translate3d(0, 14px, 0) scale(0.985);
       }
 
       /* Form controls */
       .wish-form {
         display: flex;
         flex-direction: column;
-        gap: 14px;
+        gap: 12px;
         text-align: left;
       }
 
@@ -788,7 +855,7 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
-        font-size: 0.9rem;
+        font-size: 0.88rem;
         font-weight: 600;
         color: #f1f5f9;
         padding: 0 2px;
@@ -796,20 +863,20 @@
 
       .char-count {
         font-family: var(--font-mono);
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         font-variant-numeric: tabular-nums;
         color: #94a3b8;
       }
 
       .name-input {
         width: 100%;
-        min-height: 52px;
-        padding: 13px 16px;
-        font-size: 1.05rem;
+        min-height: 50px;
+        padding: 12px 16px;
+        font-size: 1.04rem;
         font-family: var(--font-body);
         color: #f8fafc;
-        background: rgba(5, 7, 22, 0.78);
-        border: 1.5px solid rgba(255, 255, 255, 0.24);
+        background: rgba(5, 7, 22, 0.8);
+        border: 1.5px solid rgba(255, 255, 255, 0.22);
         border-radius: 14px;
         outline: none;
         transition:
@@ -825,15 +892,15 @@
       .name-input:focus {
         border-color: var(--focus-ring);
         background: rgba(8, 10, 30, 0.94);
-        box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.14), 0 0 24px var(--glitter-shadow);
+        box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12), 0 0 20px var(--glitter-shadow);
       }
 
       .form-error {
-        margin: -4px 2px 0;
-        font-size: 0.85rem;
+        margin: -2px 2px 0;
+        font-size: 0.84rem;
         font-weight: 600;
         color: #fca5a5;
-        min-height: 1.2em;
+        min-height: 1.15em;
       }
 
       .form-error:empty {
@@ -844,39 +911,39 @@
       .btn-glow {
         position: relative;
         width: 100%;
-        min-height: 54px;
-        padding: 14px 22px;
+        min-height: 52px;
+        padding: 13px 22px;
         border: 0;
         border-radius: 15px;
         cursor: pointer;
         font-family: var(--font-display);
-        font-size: 1.1rem;
+        font-size: 1.08rem;
         font-weight: 800;
         letter-spacing: 0.01em;
         color: var(--btn-text);
         background: var(--btn-grad);
         background-size: 180% 100%;
         box-shadow:
-          0 0 0 1px rgba(255, 255, 255, 0.45) inset,
-          0 8px 30px var(--btn-glow-a),
-          0 0 22px var(--btn-glow-b);
+          0 0 0 1px rgba(255, 255, 255, 0.42) inset,
+          0 8px 28px var(--btn-glow-a),
+          0 0 18px var(--btn-glow-b);
         transition:
-          transform 0.16s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.16s cubic-bezier(0.22, 1, 0.36, 1),
           box-shadow 0.18s ease,
           background-position 0.35s ease;
       }
 
       .btn-glow:hover {
         background-position: 100% 50%;
-        transform: translateY(-2px);
+        transform: translate3d(0, -2px, 0);
         box-shadow:
           0 0 0 1px rgba(255, 255, 255, 0.65) inset,
-          0 12px 38px var(--btn-glow-a),
-          0 0 30px var(--btn-glow-b);
+          0 12px 34px var(--btn-glow-a),
+          0 0 24px var(--btn-glow-b);
       }
 
       .btn-glow:active {
-        transform: translateY(0) scale(0.985);
+        transform: translate3d(0, 0, 0) scale(0.985);
       }
 
       .btn-glow:focus-visible,
@@ -888,20 +955,83 @@
         outline-offset: 2px;
       }
 
+      /* 2027 Fortune section (shared cleanly under form or wish) */
+      .fortune-area {
+        margin-top: 14px;
+        padding-top: 14px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .btn-fortune {
+        min-height: 42px;
+        padding: 9px 18px;
+        border-radius: 999px;
+        border: 1px solid var(--fortune-border);
+        background: var(--fortune-bg);
+        color: var(--fortune-text);
+        font-family: var(--font-display);
+        font-size: 0.86rem;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        cursor: pointer;
+        transition: transform 0.16s ease, filter 0.16s ease, border-color 0.16s ease;
+      }
+
+      .btn-fortune:hover {
+        transform: translate3d(0, -1px, 0);
+        filter: brightness(1.12);
+      }
+
+      .btn-fortune:active {
+        transform: scale(0.975);
+      }
+
+      html[data-theme="y2k"] .btn-fortune {
+        border-radius: 8px;
+      }
+
+      html[data-theme="emo"] .btn-fortune {
+        border-radius: 6px;
+      }
+
+      .fortune-box {
+        width: 100%;
+        padding: 12px 15px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.055);
+        border: 1px dashed var(--fortune-border);
+        color: var(--fortune-text);
+        font-family: var(--font-body);
+        font-size: 0.9rem;
+        line-height: 1.48;
+        transition: opacity 0.24s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .fortune-box[hidden] {
+        display: none;
+      }
+
+      .fortune-box.is-popping {
+        animation: pop-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
       .card-footnote {
-        margin: 18px 0 0;
-        font-size: 0.78rem;
+        margin: 14px 0 0;
+        font-size: 0.76rem;
         color: #94a3b8;
       }
 
       /* Wish Screen */
       .wish-headline {
-        font-size: clamp(1.9rem, 6.2vw, 3.05rem);
-        line-height: 1.18;
+        font-size: clamp(1.9rem, 6.2vw, 2.95rem);
+        line-height: 1.16;
         overflow-wrap: anywhere;
         word-break: break-word;
         color: #f8fafc;
-        text-shadow: 0 3px 18px var(--glitter-shadow);
       }
 
       .wish-headline .wish-prefix,
@@ -922,8 +1052,6 @@
         -webkit-background-clip: text;
         background-clip: text;
         -webkit-text-fill-color: transparent;
-        text-shadow: none;
-        filter: drop-shadow(0 2px 14px var(--glitter-shadow));
         padding: 0 2px;
       }
 
@@ -935,38 +1063,37 @@
         background-image: linear-gradient(95deg, #ff7cc0, #ffffff, #f43f5e);
       }
 
-      .wish-headline:focus,
-      .wish-name-highlight:focus {
+      .wish-headline:focus {
         outline: none;
       }
 
       .wish-headline.is-popping {
-        animation: pop-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation: pop-in 0.56s cubic-bezier(0.22, 1, 0.36, 1) both;
       }
 
       @keyframes pop-in {
         0% {
           opacity: 0;
-          transform: scale(0.75) translateY(10px);
+          transform: scale(0.82) translate3d(0, 8px, 0);
         }
         70% {
           opacity: 1;
-          transform: scale(1.06) translateY(-2px);
+          transform: scale(1.04) translate3d(0, -1px, 0);
         }
         100% {
           opacity: 1;
-          transform: scale(1) translateY(0);
+          transform: scale(1) translate3d(0, 0, 0);
         }
       }
 
       .quote-box {
-        margin: 22px auto 26px;
+        margin: 20px auto 22px;
         padding: 18px 20px;
         max-width: 44ch;
         background: rgba(255, 255, 255, 0.055);
         border: 1px solid rgba(255, 255, 255, 0.14);
         border-radius: 16px;
-        min-height: 86px;
+        min-height: 84px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -976,15 +1103,15 @@
         margin: 0;
         font-family: var(--font-quote);
         font-style: italic;
-        font-size: clamp(1.04rem, 2.8vw, 1.2rem);
+        font-size: clamp(1.03rem, 2.8vw, 1.18rem);
         line-height: 1.55;
         color: #f1f5f9;
-        transition: opacity 0.22s ease, transform 0.22s ease;
+        transition: opacity 0.2s ease, transform 0.2s ease;
       }
 
       .quote-text.is-swapping {
         opacity: 0;
-        transform: translateY(4px);
+        transform: translate3d(0, 4px, 0);
       }
 
       .action-row {
@@ -997,11 +1124,11 @@
       .btn-secondary {
         flex: 1 1 auto;
         min-height: 46px;
-        padding: 10px 16px;
+        padding: 10px 15px;
         border-radius: 12px;
         cursor: pointer;
         font-family: var(--font-display);
-        font-size: 0.86rem;
+        font-size: 0.85rem;
         font-weight: 700;
         color: #f8fafc;
         background: rgba(255, 255, 255, 0.09);
@@ -1009,18 +1136,18 @@
         transition:
           background-color 0.16s ease,
           border-color 0.16s ease,
-          transform 0.16s ease;
+          transform 0.14s ease;
         white-space: nowrap;
       }
 
       .btn-secondary:hover {
         background: rgba(255, 255, 255, 0.17);
         border-color: rgba(253, 224, 71, 0.72);
-        transform: translateY(-1px);
+        transform: translate3d(0, -1px, 0);
       }
 
       .btn-secondary:active {
-        transform: translateY(0) scale(0.98);
+        transform: scale(0.98);
       }
 
       .btn-secondary.btn-share {
@@ -1068,7 +1195,7 @@
         position: relative;
         z-index: 11;
         width: 100%;
-        max-width: 540px;
+        max-width: 520px;
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
@@ -1082,13 +1209,13 @@
         color: #111827;
         border: 3px solid #f43f5e;
         border-radius: 10px;
-        box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.55), 0 0 18px rgba(253, 224, 71, 0.25);
+        box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.52), 0 0 14px rgba(253, 224, 71, 0.2);
         overflow: hidden;
         transition: transform 0.18s ease, opacity 0.22s ease;
       }
 
       .parody-ad:hover {
-        transform: translateY(-2px) rotate(0deg);
+        transform: translate3d(0, -2px, 0) rotate(0deg);
       }
 
       .parody-ad[hidden] {
@@ -1103,7 +1230,7 @@
         padding: 4px 6px 4px 8px;
         background: linear-gradient(90deg, #1d4ed8, #7e22ce);
         color: #fff;
-        font-size: 0.65rem;
+        font-size: 0.64rem;
         font-weight: 800;
         letter-spacing: 0.04em;
         text-transform: uppercase;
@@ -1152,14 +1279,14 @@
 
       .ad-title {
         font-family: var(--font-cringe);
-        font-size: 0.88rem;
+        font-size: 0.86rem;
         font-weight: 700;
         line-height: 1.2;
         color: #9f1239;
       }
 
       .ad-copy {
-        font-size: 0.74rem;
+        font-size: 0.73rem;
         line-height: 1.3;
         color: #374151;
       }
@@ -1170,7 +1297,7 @@
         align-self: flex-start;
         padding: 3px 8px;
         border-radius: 4px;
-        font-size: 0.68rem;
+        font-size: 0.67rem;
         font-weight: 800;
         text-transform: uppercase;
         background: #facc15;
@@ -1178,7 +1305,6 @@
         border: 1.5px solid #111827;
       }
 
-      /* Distinct joyful 2018 palettes per parody ad */
       .ad-samosa {
         border-color: #f59e0b;
         background: #fffbeb;
@@ -1245,14 +1371,13 @@
         color: #1e3a8a;
       }
 
-      /* Y2K Cyber parody ad styling (Windows 2000 / Aqua Chrome) */
       html[data-theme="y2k"] .parody-ad {
         border-radius: 4px;
         border: 2px solid #94a3b8;
         border-top-color: #e2e8f0;
         border-left-color: #e2e8f0;
         background: #ecfeff;
-        box-shadow: 4px 4px 0 rgba(2, 132, 199, 0.45), 0 0 18px rgba(56, 232, 255, 0.22);
+        box-shadow: 4px 4px 0 rgba(2, 132, 199, 0.45), 0 0 16px rgba(56, 232, 255, 0.2);
       }
       html[data-theme="y2k"] .ad-chrome {
         background: linear-gradient(90deg, #0c4a6e, #0284c7, #38bdf8);
@@ -1277,7 +1402,6 @@
         border-color: #e2e8f0;
       }
 
-      /* MySpace Emo parody ad styling (Black, Hot Pink & Zine Contrast) */
       html[data-theme="emo"] .parody-ad {
         border-radius: 2px;
         border: 2.5px solid #ff2d92;
@@ -1316,12 +1440,12 @@
         position: relative;
         z-index: 14;
         width: 100%;
-        padding: 12px 16px 18px;
+        padding: 10px 16px 16px;
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         justify-content: center;
-        gap: 12px 18px;
+        gap: 10px 16px;
         text-align: center;
       }
 
@@ -1329,7 +1453,7 @@
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        padding: 6px 12px;
+        padding: 5px 12px;
         background: #020617;
         border: 2px ridge #64748b;
         border-radius: 6px;
@@ -1338,14 +1462,14 @@
 
       .counter-label {
         font-family: var(--marquee-font);
-        font-size: 0.74rem;
+        font-size: 0.72rem;
         color: #cbd5e1;
       }
 
       .counter-digits {
         font-family: var(--font-mono);
         font-variant-numeric: tabular-nums;
-        font-size: 0.92rem;
+        font-size: 0.9rem;
         font-weight: 800;
         letter-spacing: 0.1em;
         color: var(--counter-text);
@@ -1357,7 +1481,7 @@
       }
 
       .footer-note {
-        font-size: 0.75rem;
+        font-size: 0.74rem;
         color: #94a3b8;
       }
 
@@ -1368,7 +1492,7 @@
         border-radius: 8px;
         padding: 6px 12px;
         min-height: 36px;
-        font-size: 0.76rem;
+        font-size: 0.75rem;
         font-weight: 700;
         cursor: pointer;
       }
@@ -1377,38 +1501,38 @@
         display: none;
       }
 
-      /* Non-blocking toast banner for parody ads & share feedback */
+      /* Non-blocking toast banner */
       .toast-region {
         position: fixed;
-        top: 52px;
+        top: 48px;
         left: 50%;
-        transform: translateX(-50%) translateY(-16px);
+        transform: translate3d(-50%, -16px, 0);
         z-index: 40;
         pointer-events: none;
         opacity: 0;
-        transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+        transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
         max-width: calc(100vw - 32px);
       }
 
       .toast-region.is-visible {
         opacity: 1;
-        transform: translateX(-50%) translateY(0);
+        transform: translate3d(-50%, 0, 0);
       }
 
       .toast-pill {
-        padding: 11px 18px;
+        padding: 10px 18px;
         border-radius: 12px;
         background: var(--toast-bg);
         border: 2px solid var(--toast-border);
-        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 18px var(--glitter-shadow);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
         color: var(--toast-text);
         font-family: var(--font-display);
-        font-size: 0.92rem;
+        font-size: 0.9rem;
         font-weight: 800;
         text-align: center;
       }
 
-      /* Desktop wide layout: push 6 parody ads cleanly into left/right outer rails */
+      /* Desktop wide layout: outer rails for 6 parody ads */
       @media (min-width: 1060px) {
         .ads-layer {
           display: contents;
@@ -1463,11 +1587,18 @@
         }
 
         .glass-card {
-          padding: 44px 40px 38px;
+          padding: 36px 36px 32px;
         }
       }
 
-      /* Hide outer floating badges on narrower screens so edges never collide with card */
+      /* Prevent edge stars/emojis from colliding with card on mid-wide screens */
+      @media (max-width: 1299px) {
+        .spin-star,
+        .bounce-emoji {
+          display: none;
+        }
+      }
+
       @media (max-width: 1059px) {
         .edge-flair {
           display: none;
@@ -1478,24 +1609,22 @@
         }
       }
 
-      @media (min-width: 1060px) and (max-width: 1220px) {
-        .spin-star,
-        .bounce-emoji {
-          display: none;
-        }
-      }
-
       /* Phone layout refinements */
       @media (max-width: 600px) {
         .page-shell {
-          padding: 14px 12px 18px;
-          gap: 16px;
+          padding: 12px 12px 16px;
+          gap: 14px;
           justify-content: flex-start;
         }
 
         .glass-card {
-          padding: 28px 18px 24px;
+          padding: 24px 18px 22px;
           border-radius: 22px;
+        }
+
+        .countdown-strip {
+          margin-bottom: 14px;
+          padding: 6px 12px;
         }
 
         .action-row {
@@ -1526,9 +1655,9 @@
 
         .theme-btn,
         .audio-btn {
-          min-height: 44px;
+          min-height: 42px;
           padding: 8px 10px;
-          font-size: 0.73rem;
+          font-size: 0.72rem;
         }
       }
 
@@ -1538,7 +1667,6 @@
         }
       }
 
-      /* Reduced motion compliance */
       @media (prefers-reduced-motion: reduce) {
         .marquee-track,
         .badge-blink,
@@ -1547,6 +1675,8 @@
         .mini-bounce,
         .glass-card::before,
         .glitter-text,
+        .wish-headline.is-popping,
+        .fortune-box.is-popping,
         .wish-name-highlight {
           animation: none !important;
         }
@@ -1557,9 +1687,11 @@
 
         .screen,
         .quote-text,
+        .fortune-box,
         .parody-ad,
         .btn-glow,
         .btn-secondary,
+        .btn-fortune,
         .toast-region {
           transition-duration: 0.01ms !important;
         }
@@ -1568,6 +1700,7 @@
   </head>
   <body data-screen="start">
     <canvas id="fx-canvas" data-testid="fireworks-canvas" aria-hidden="true"></canvas>
+    <canvas id="share-card-canvas" width="1080" height="1350" data-testid="share-card-canvas" hidden aria-hidden="true"></canvas>
 
     <!-- Non-blocking toast banner -->
     <div id="toast" class="toast-region" role="status" aria-live="polite" aria-atomic="true">
@@ -1629,15 +1762,21 @@
         <span class="mini-bounce" data-flair-emoji="1" style="animation-delay: 0.5s">✨</span>
       </div>
 
-      <!-- Clean, readable glassmorphism center card -->
+      <!-- Clean, aesthetic central glassmorphism card -->
       <section class="center-stage" aria-label="New Year 2027 Wish Generator">
         <div class="glass-card">
+          <!-- Local-time midnight countdown -->
+          <div id="countdown-strip" class="countdown-strip" data-testid="midnight-countdown" aria-live="off">
+            <span id="countdown-label" class="countdown-label">Midnight 2027 in</span>
+            <span id="countdown-time" class="countdown-time">00:00:00</span>
+          </div>
+
           <!-- START SCREEN -->
           <div id="start-screen" class="screen">
             <p class="eyebrow">Midnight Wishes</p>
             <h1 class="glitter-text hero-title">Hello 2027!</h1>
             <p class="hero-subtitle">
-              Enter a name below to unwrap a sparkly New Year wish with fireworks and a shareable link.
+              Enter a name to unwrap a sparkly New Year wish card and shareable link.
             </p>
 
             <form id="wish-form" class="wish-form" novalidate>
@@ -1659,7 +1798,7 @@
               <button id="make-wish-btn" type="submit" class="btn-glow">Make my wish ✨</button>
             </form>
 
-            <p class="card-footnote">Tap anywhere on the night sky for extra sparks.</p>
+            <p class="card-footnote">Tap anywhere on the sky for sparks.</p>
           </div>
 
           <!-- WISH SCREEN -->
@@ -1672,7 +1811,7 @@
             </h1>
 
             <div class="quote-box">
-              <p id="wish-quote" class="quote-text"></p>
+              <p id="wish-quote" class="quote-text" aria-live="polite"></p>
             </div>
 
             <div class="action-row">
@@ -1685,6 +1824,12 @@
               <label for="share-url-input">Copy your wish link:</label>
               <input id="share-url-input" type="text" readonly />
             </div>
+          </div>
+
+          <!-- 2027 Fortune Button & Reveal -->
+          <div class="fortune-area">
+            <button id="fortune-btn" type="button" class="btn-fortune">Tap for your 2027 fortune</button>
+            <p id="fortune-box" class="fortune-box" role="status" aria-live="polite" hidden></p>
           </div>
         </div>
       </section>
@@ -1754,7 +1899,7 @@
         <aside class="parody-ad ad-vibe" data-ad-id="vibe">
           <div class="ad-chrome">
             <span class="ad-tag">parody ad</span>
-            <button type="button" class="ad-close-btn" aria-label="Close parody ad: Scientists amazed by your 2027 vibe">×</button>
+            <button type="button" class="ad-close-btn" aria-label="Close parody ad: Experts stunned by this vibe">×</button>
           </div>
           <button type="button" class="ad-body-btn">
             <span class="ad-title">Experts stunned by this vibe</span>
@@ -1782,6 +1927,9 @@
         const MAX_NAME_LENGTH = 30;
         const DEFAULT_THEME = "2018";
         const THEME_STORAGE_KEY = "ny2027_theme";
+        const MUTE_STORAGE_KEY = "ny2027_muted";
+        const CARD_WIDTH = 1080;
+        const CARD_HEIGHT = 1350;
 
         const THEMES = {
           "2018": {
@@ -1795,7 +1943,21 @@
               "🎉 100% REAL SPARKLES · ZERO COOKIES · FREE VIBES 🎉",
               "✨ TYPE YOUR NAME FOR INSTANT CELEBRATION ✨"
             ],
-            colors: ["#fde047", "#ff5ec4", "#38e8ff", "#5effa3", "#c084fc", "#ffffff", "#fb923c"]
+            colors: ["#fde047", "#ff5ec4", "#38e8ff", "#5effa3", "#c084fc", "#ffffff", "#fb923c"],
+            card: {
+              bgTop: "#05061a",
+              bgMid: "#1e114a",
+              bgBottom: "#0a051f",
+              glowA: "rgba(255, 94, 196, 0.36)",
+              glowB: "rgba(56, 232, 255, 0.28)",
+              accentA: "#fde047",
+              accentB: "#ff75ca",
+              accentC: "#5ceeff",
+              border: "rgba(253, 224, 71, 0.55)",
+              eyebrow: "#fde047",
+              text: "#f8fafc",
+              muted: "#e2e8f0"
+            }
           },
           y2k: {
             label: "Y2K Cyber",
@@ -1808,7 +1970,21 @@
               "💿 CHROME VIBES · DIAL-UP SPEED · FUTURE READY 💿",
               "⚡ ENTER NAME TO LAUNCH CYBER WISH ⚡"
             ],
-            colors: ["#38e8ff", "#a3e635", "#e2e8f0", "#67f3ff", "#0ea5e9", "#ffffff"]
+            colors: ["#38e8ff", "#a3e635", "#e2e8f0", "#67f3ff", "#0ea5e9", "#ffffff"],
+            card: {
+              bgTop: "#020a14",
+              bgMid: "#062b44",
+              bgBottom: "#02101c",
+              glowA: "rgba(56, 232, 255, 0.34)",
+              glowB: "rgba(163, 230, 53, 0.22)",
+              accentA: "#e2e8f0",
+              accentB: "#38e8ff",
+              accentC: "#a3e635",
+              border: "rgba(103, 243, 255, 0.65)",
+              eyebrow: "#67f3ff",
+              text: "#f8fafc",
+              muted: "#e0f2fe"
+            }
           },
           emo: {
             label: "MySpace Emo",
@@ -1821,7 +1997,21 @@
               "🖤 IT WAS NEVER A PHASE, 2027 IS OUR YEAR 🖤",
               "⚡ SIGN MY GUESTBOOK & SHARE UR WISH ⚡"
             ],
-            colors: ["#ff2d92", "#f43f5e", "#a855f7", "#ffffff", "#ff7cc0", "#cbd5e1"]
+            colors: ["#ff2d92", "#f43f5e", "#a855f7", "#ffffff", "#ff7cc0", "#cbd5e1"],
+            card: {
+              bgTop: "#070209",
+              bgMid: "#2b0920",
+              bgBottom: "#09020b",
+              glowA: "rgba(255, 45, 146, 0.36)",
+              glowB: "rgba(168, 85, 247, 0.28)",
+              accentA: "#ffffff",
+              accentB: "#ff4fa3",
+              accentC: "#f43f5e",
+              border: "rgba(255, 79, 163, 0.72)",
+              eyebrow: "#ff7cc0",
+              text: "#f8fafc",
+              muted: "#ffe4f1"
+            }
           }
         };
 
@@ -1877,6 +2067,30 @@
           "May 2027 be your happiest chapter yet—bright, silly, peaceful, and unmistakably yours."
         ];
 
+        // 20 original 2027 fortunes
+        const FORTUNES = [
+          "🔮 A spontaneous plan in March becomes your favorite memory of the entire year.",
+          "✨ Your USB cable will finally plug in right on the very first try (mostly).",
+          "🪩 Expect an unexpected text that makes you grin at your phone like a rom-com lead.",
+          "🥟 Extra chutney and effortless good timing will follow you into every season.",
+          "🌈 A worry you carried through last year quietly dissolves before summer arrives.",
+          "🚀 You are about to level up in a skill you almost gave up on last autumn.",
+          "💌 Someone is secretly grateful for something small and kind you did recently.",
+          "☕ Your mornings get noticeably calmer—and your playlists get wildly better.",
+          "🎉 A bold 'yes' in the first half of 2027 opens a door you didn't know existed.",
+          "🌟 Good luck energy peaks on ordinary Tuesdays. Keep your sunglasses handy.",
+          "📚 The advice you needed most arrives disguised as a random joke from a friend.",
+          "💎 You will finally clear at least 47 browser tabs and feel invincible afterward.",
+          "🌅 A slow sunset later this year gives you total clarity on your next big leap.",
+          "🍀 Lucky color: glitter. Lucky vibe: unbothered. Lucky snack: whatever is warm.",
+          "🎶 A song you haven't heard yet becomes the soundtrack to your best road trip.",
+          "🫶 Better boundaries bring way better people straight into your front row.",
+          "⚡ A tiny creative spark turns into something surprisingly proud-worthy by October.",
+          "🛋️ Zero guilt will attach itself to your finest Sunday afternoon naps.",
+          "🏆 Main-character energy unlocked—without any of the unnecessary plot drama.",
+          "🎆 2027 hands you one unforgettable plot twist that actually goes completely right."
+        ];
+
         // Pure helper logic
         function sanitizeTheme(raw) {
           if (typeof raw !== "string") return DEFAULT_THEME;
@@ -1891,6 +2105,15 @@
           return Array.from(collapsed).slice(0, MAX_NAME_LENGTH).join("");
         }
 
+        function parseQuoteIndex(raw, length) {
+          if (typeof raw !== "string" && typeof raw !== "number") return -1;
+          const text = String(raw).trim();
+          if (!/^\d+$/.test(text)) return -1;
+          const parsed = Number.parseInt(text, 10);
+          if (!Number.isInteger(parsed) || parsed < 0 || parsed >= length) return -1;
+          return parsed;
+        }
+
         function pickNextQuoteIndex(lastIndex, length, randomFn) {
           if (length <= 0) return 0;
           if (length === 1) return 0;
@@ -1902,19 +2125,141 @@
           return next;
         }
 
-        function buildShareUrl(name, baseHref, theme) {
+        function buildShareUrl(name, baseHref, theme, quoteIndex) {
           const safe = sanitizeName(name);
           const safeTheme = sanitizeTheme(theme);
+          const safeQuote = parseQuoteIndex(quoteIndex, QUOTES.length);
           const url = new URL(baseHref);
           url.search = "";
           url.hash = "";
           if (safe) {
             url.searchParams.set("name", safe);
+            if (safeQuote >= 0) {
+              url.searchParams.set("q", String(safeQuote));
+            }
           }
           if (safeTheme !== DEFAULT_THEME) {
             url.searchParams.set("theme", safeTheme);
           }
           return url.toString();
+        }
+
+        function slugifyFilename(name) {
+          const base = sanitizeName(name)
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "");
+          return base || "friend";
+        }
+
+        function getCountdownState(nowDate) {
+          const now = nowDate instanceof Date ? nowDate : new Date();
+          const newYear2027 = new Date(2027, 0, 1, 0, 0, 0, 0);
+          const nowMs = now.getTime();
+          const nyMs = newYear2027.getTime();
+          let diffMs;
+          let label;
+          let isMidnightWindow = false;
+          let targetKey;
+
+          if (nowMs < nyMs) {
+            diffMs = nyMs - nowMs;
+            label = "Midnight 2027 in";
+            targetKey = "2027-01-01";
+          } else if (nowMs - nyMs < 60 * 60 * 1000) {
+            diffMs = 0;
+            label = "It's 2027! Happy New Year";
+            isMidnightWindow = true;
+            targetKey = "2027-01-01-arrived";
+          } else {
+            const nextMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0);
+            diffMs = Math.max(0, nextMidnight.getTime() - nowMs);
+            label = "Next midnight in";
+            targetKey =
+              nextMidnight.getFullYear() + "-" + (nextMidnight.getMonth() + 1) + "-" + nextMidnight.getDate();
+          }
+
+          if (isMidnightWindow) {
+            return {
+              label: label,
+              display: "12:00 AM 🎉",
+              isMidnight: true,
+              remainingMs: 0,
+              targetKey: targetKey
+            };
+          }
+
+          const totalSec = Math.ceil(diffMs / 1000);
+          const days = Math.floor(totalSec / 86400);
+          const hours = Math.floor((totalSec % 86400) / 3600);
+          const mins = Math.floor((totalSec % 3600) / 60);
+          const secs = totalSec % 60;
+          const pad = function (n) {
+            return String(n).padStart(2, "0");
+          };
+          const display =
+            days > 0
+              ? days + "d " + pad(hours) + ":" + pad(mins) + ":" + pad(secs)
+              : pad(hours) + ":" + pad(mins) + ":" + pad(secs);
+
+          return {
+            label: label,
+            display: display,
+            isMidnight: totalSec <= 0,
+            remainingMs: diffMs,
+            targetKey: targetKey
+          };
+        }
+
+        function wrapCanvasLines(ctx, text, maxWidth, maxLines) {
+          const words = String(text || "").split(/\s+/).filter(Boolean);
+          if (words.length === 0) return [];
+          const lines = [];
+          let line = "";
+
+          for (let i = 0; i < words.length; i += 1) {
+            const word = words[i];
+            const testLine = line ? line + " " + word : word;
+            if (ctx.measureText(testLine).width <= maxWidth) {
+              line = testLine;
+            } else {
+              if (line) {
+                lines.push(line);
+                if (maxLines && lines.length >= maxLines - 1) {
+                  let rest = word;
+                  for (let j = i + 1; j < words.length; j += 1) {
+                    const candidate = rest + " " + words[j];
+                    if (ctx.measureText(candidate).width <= maxWidth) {
+                      rest = candidate;
+                    } else {
+                      rest = rest.replace(/\.+$/, "") + "…";
+                      break;
+                    }
+                  }
+                  lines.push(rest);
+                  return lines;
+                }
+              }
+              if (ctx.measureText(word).width > maxWidth) {
+                const chars = Array.from(word);
+                let chunk = "";
+                for (let c = 0; c < chars.length; c += 1) {
+                  const nextChunk = chunk + chars[c];
+                  if (ctx.measureText(nextChunk).width <= maxWidth) {
+                    chunk = nextChunk;
+                  } else {
+                    if (chunk) lines.push(chunk);
+                    chunk = chars[c];
+                  }
+                }
+                line = chunk;
+              } else {
+                line = word;
+              }
+            }
+          }
+          if (line) lines.push(line);
+          return maxLines ? lines.slice(0, maxLines) : lines;
         }
 
         // DOM references
@@ -1931,6 +2276,12 @@
         const tryAnotherBtn = document.getElementById("try-another-btn");
         const shareFallback = document.getElementById("share-fallback");
         const shareUrlInput = document.getElementById("share-url-input");
+        const fortuneBtn = document.getElementById("fortune-btn");
+        const fortuneBox = document.getElementById("fortune-box");
+        const countdownStrip = document.getElementById("countdown-strip");
+        const countdownLabel = document.getElementById("countdown-label");
+        const countdownTime = document.getElementById("countdown-time");
+        const shareCardCanvas = document.getElementById("share-card-canvas");
         const toastRegion = document.getElementById("toast");
         const toastText = document.getElementById("toast-text");
         const visitorCounterEl = document.getElementById("visitor-counter");
@@ -1946,7 +2297,28 @@
         const marqueeItems = Array.from(document.querySelectorAll(".marquee-item"));
         const themeMetaEl = document.querySelector('meta[name="theme-color"]');
 
-        const MUTE_STORAGE_KEY = "ny2027_muted";
+        // State
+        let currentTheme = DEFAULT_THEME;
+        let currentName = "";
+        let lastQuoteIndex = -1;
+        let lastFortuneIndex = -1;
+        let quoteSwapTimer = null;
+        let toastTimer = null;
+        let counterValue = 4202027;
+        let counterInterval = null;
+        let countdownInterval = null;
+        let lastMidnightTargetKey = "";
+        let midnightCelebratedKey = "";
+        let shareCardState = {
+          key: "",
+          blob: null,
+          file: null,
+          ready: false,
+          pending: false
+        };
+        const reducedMotionQuery = window.matchMedia
+          ? window.matchMedia("(prefers-reduced-motion: reduce)")
+          : { matches: false };
 
         // Retro 8-bit Web Audio synthesizer (lazy init, autoplay-safe)
         const retroAudio = (function () {
@@ -2012,9 +2384,7 @@
               masterGain.connect(ctx.destination);
             }
             if (ctx.state === "suspended") {
-              ctx.resume().catch(function () {
-                // Autoplay restricted until next gesture
-              });
+              ctx.resume().catch(function () {});
             }
             return ctx;
           }
@@ -2052,7 +2422,7 @@
           }
 
           function tickNote() {
-            if (!musicPlaying || isMuted) return;
+            if (!musicPlaying || isMuted || document.hidden) return;
             const track = melodies[currentTheme] || melodies["2018"];
             const idx = stepIndex % track.lead.length;
             const leadFreq = track.lead[idx];
@@ -2125,7 +2495,7 @@
 
             if (isMuted) {
               stopLoopTimer();
-            } else if (musicPlaying) {
+            } else if (musicPlaying && !document.hidden) {
               startMusicLoop();
             }
 
@@ -2136,7 +2506,16 @@
           }
 
           function restartIfPlaying() {
-            if (musicPlaying && !isMuted) {
+            stepIndex = 0;
+            if (musicPlaying && !isMuted && !document.hidden) {
+              startMusicLoop();
+            }
+          }
+
+          function handleVisibility() {
+            if (document.hidden) {
+              stopLoopTimer();
+            } else if (musicPlaying && !isMuted) {
               startMusicLoop();
             }
           }
@@ -2157,6 +2536,10 @@
             } else if (type === "quote") {
               playTone(587, 0.08, 0.12, "triangle", 0);
               playTone(880, 0.14, 0.12, "triangle", 0.07);
+            } else if (type === "fortune") {
+              playTone(440, 0.08, 0.12, "triangle", 0);
+              playTone(659, 0.08, 0.12, "triangle", 0.06);
+              playTone(988, 0.16, 0.14, "triangle", 0.12);
             } else if (type === "share") {
               playTone(659, 0.08, 0.13, "square", 0);
               playTone(988, 0.14, 0.13, "square", 0.08);
@@ -2171,19 +2554,261 @@
             toggleMusic: toggleMusic,
             toggleMute: toggleMute,
             restartIfPlaying: restartIfPlaying,
+            handleVisibility: handleVisibility,
             playSfx: playSfx
           };
         })();
 
-        // State
-        let currentTheme = DEFAULT_THEME;
-        let currentName = "";
-        let lastQuoteIndex = -1;
-        let toastTimer = null;
-        let counterValue = 4202027;
-        const reducedMotionQuery = window.matchMedia
-          ? window.matchMedia("(prefers-reduced-motion: reduce)")
-          : { matches: false };
+        // Share wish card renderer (1080x1350 pre-generated before Share tap)
+        function drawSparkleStar(ctx, x, y, r, color, alpha) {
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = color;
+          ctx.translate(x, y);
+          ctx.beginPath();
+          for (let i = 0; i < 8; i += 1) {
+            const radius = i % 2 === 0 ? r : r * 0.28;
+            const angle = (Math.PI * i) / 4;
+            if (i === 0) {
+              ctx.moveTo(Math.cos(angle) * radius, Math.sin(angle) * radius);
+            } else {
+              ctx.lineTo(Math.cos(angle) * radius, Math.sin(angle) * radius);
+            }
+          }
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+        }
+
+        function drawWishCardCanvas(name, quote, themeKey) {
+          if (!shareCardCanvas) return null;
+          const ctx = shareCardCanvas.getContext("2d");
+          if (!ctx) return null;
+
+          const safeName = sanitizeName(name) || "Friend";
+          const cfg = THEMES[sanitizeTheme(themeKey)];
+          const pal = cfg.card;
+
+          shareCardCanvas.width = CARD_WIDTH;
+          shareCardCanvas.height = CARD_HEIGHT;
+
+          // Background gradient
+          const bgGrad = ctx.createLinearGradient(0, 0, 0, CARD_HEIGHT);
+          bgGrad.addColorStop(0, pal.bgTop);
+          bgGrad.addColorStop(0.52, pal.bgMid);
+          bgGrad.addColorStop(1, pal.bgBottom);
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, CARD_WIDTH, CARD_HEIGHT);
+
+          // Soft ambient nebula glows
+          const glow1 = ctx.createRadialGradient(260, 290, 20, 260, 290, 480);
+          glow1.addColorStop(0, pal.glowA);
+          glow1.addColorStop(1, "rgba(0,0,0,0)");
+          ctx.fillStyle = glow1;
+          ctx.fillRect(0, 0, CARD_WIDTH, CARD_HEIGHT);
+
+          const glow2 = ctx.createRadialGradient(840, 1020, 20, 840, 1020, 520);
+          glow2.addColorStop(0, pal.glowB);
+          glow2.addColorStop(1, "rgba(0,0,0,0)");
+          ctx.fillStyle = glow2;
+          ctx.fillRect(0, 0, CARD_WIDTH, CARD_HEIGHT);
+
+          // Subtle deterministic starfield & sparkles
+          let seed = 2027 + safeName.length * 37 + (lastQuoteIndex + 1) * 19;
+          const nextRand = function () {
+            seed = (seed * 1664525 + 1013904223) % 4294967296;
+            return seed / 4294967296;
+          };
+
+          for (let i = 0; i < 64; i += 1) {
+            const sx = nextRand() * CARD_WIDTH;
+            const sy = nextRand() * CARD_HEIGHT;
+            const sr = 1.4 + nextRand() * 3.1;
+            ctx.globalAlpha = 0.28 + nextRand() * 0.56;
+            ctx.fillStyle = i % 5 === 0 ? pal.accentA : "#ffffff";
+            ctx.beginPath();
+            ctx.arc(sx, sy, sr, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+
+          // Mini celebratory firework bursts
+          const burstCenters = [
+            [185, 220, pal.accentA, pal.accentB],
+            [895, 240, pal.accentC, pal.accentA],
+            [195, 1120, pal.accentB, pal.accentC],
+            [880, 1105, pal.accentA, "#ffffff"]
+          ];
+          burstCenters.forEach(function (b) {
+            for (let k = 0; k < 14; k += 1) {
+              const ang = (Math.PI * 2 * k) / 14;
+              const inner = 24;
+              const outer = 68 + (k % 2) * 26;
+              ctx.strokeStyle = k % 2 === 0 ? b[2] : b[3];
+              ctx.globalAlpha = 0.55;
+              ctx.lineWidth = 3.5;
+              ctx.lineCap = "round";
+              ctx.beginPath();
+              ctx.moveTo(b[0] + Math.cos(ang) * inner, b[1] + Math.sin(ang) * inner);
+              ctx.lineTo(b[0] + Math.cos(ang) * outer, b[1] + Math.sin(ang) * outer);
+              ctx.stroke();
+            }
+            ctx.globalAlpha = 1;
+          });
+
+          // Crisp four-point sparkles framed safely outside text areas
+          drawSparkleStar(ctx, 165, 345, 26, pal.accentA, 0.92);
+          drawSparkleStar(ctx, 920, 385, 22, pal.accentC, 0.88);
+          drawSparkleStar(ctx, 165, 1185, 18, pal.accentB, 0.85);
+          drawSparkleStar(ctx, 915, 1185, 22, pal.accentA, 0.9);
+          drawSparkleStar(ctx, 540, 148, 22, "#ffffff", 0.92);
+
+          // Decorative outer card border + inset rainbow crest bar
+          ctx.strokeStyle = pal.border;
+          ctx.lineWidth = 4;
+          ctx.strokeRect(48, 48, CARD_WIDTH - 96, CARD_HEIGHT - 96);
+          ctx.strokeStyle = "rgba(255,255,255,0.2)";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(68, 68, CARD_WIDTH - 136, CARD_HEIGHT - 136);
+
+          const crestGrad = ctx.createLinearGradient(50, 0, CARD_WIDTH - 50, 0);
+          crestGrad.addColorStop(0, pal.accentB);
+          crestGrad.addColorStop(0.5, pal.accentA);
+          crestGrad.addColorStop(1, pal.accentC);
+          ctx.fillStyle = crestGrad;
+          ctx.fillRect(50, 50, CARD_WIDTH - 100, 12);
+
+          // Eyebrow
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillStyle = pal.eyebrow;
+          ctx.font = '800 30px "Trebuchet MS", "Segoe UI", system-ui, sans-serif';
+          ctx.fillText("✦  CHEERS TO A BRIGHT YEAR  ✦", CARD_WIDTH / 2, 230);
+
+          // Main headline: Happy New Year 2027
+          const titleGrad = ctx.createLinearGradient(180, 310, CARD_WIDTH - 180, 490);
+          titleGrad.addColorStop(0, pal.accentA);
+          titleGrad.addColorStop(0.5, pal.accentB);
+          titleGrad.addColorStop(1, pal.accentC);
+          ctx.fillStyle = titleGrad;
+          ctx.font = '900 84px "Trebuchet MS", "Segoe UI", system-ui, sans-serif';
+          ctx.fillText("Happy New Year", CARD_WIDTH / 2, 345);
+          ctx.font = '900 132px "Trebuchet MS", "Segoe UI", system-ui, sans-serif';
+          ctx.fillText("2027", CARD_WIDTH / 2, 465);
+
+          // Recipient Name pill + bold text
+          ctx.font = '800 62px "Trebuchet MS", "Segoe UI", system-ui, sans-serif';
+          const nameLines = wrapCanvasLines(ctx, safeName, CARD_WIDTH - 240, 2);
+          let cursorY = 610;
+          ctx.fillStyle = pal.muted;
+          ctx.font = '700 28px "Trebuchet MS", "Segoe UI", system-ui, sans-serif';
+          ctx.fillText("ESPECIALLY FOR", CARD_WIDTH / 2, cursorY - 58);
+
+          ctx.fillStyle = "#ffffff";
+          ctx.font = '900 66px "Trebuchet MS", "Segoe UI", system-ui, sans-serif';
+          nameLines.forEach(function (ln, idx) {
+            ctx.fillText(ln, CARD_WIDTH / 2, cursorY + idx * 78);
+          });
+
+          // Divider sparkle line
+          const dividerY = cursorY + nameLines.length * 78 + 26;
+          ctx.strokeStyle = pal.border;
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(310, dividerY);
+          ctx.lineTo(CARD_WIDTH - 310, dividerY);
+          ctx.stroke();
+
+          // Quote box & wrapped quote text (opaque frosted surface so stars never clutter copy)
+          const boxTop = dividerY + 42;
+          const boxWidth = CARD_WIDTH - 196;
+          const boxX = 98;
+          ctx.font = 'italic 42px Georgia, "Times New Roman", serif';
+          const quoteLines = wrapCanvasLines(ctx, "“" + quote + "”", boxWidth - 96, 5);
+          const lineHeight = 60;
+          const boxHeight = Math.max(220, quoteLines.length * lineHeight + 84);
+
+          ctx.fillStyle = "rgba(8, 10, 28, 0.78)";
+          ctx.strokeStyle = "rgba(255, 255, 255, 0.28)";
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          if (typeof ctx.roundRect === "function") {
+            ctx.roundRect(boxX, boxTop, boxWidth, boxHeight, 26);
+          } else {
+            ctx.rect(boxX, boxTop, boxWidth, boxHeight);
+          }
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = pal.text;
+          const quoteStartY = boxTop + (boxHeight - (quoteLines.length - 1) * lineHeight) / 2;
+          quoteLines.forEach(function (ln, idx) {
+            ctx.fillText(ln, CARD_WIDTH / 2, quoteStartY + idx * lineHeight);
+          });
+
+          // Footer stamp (no external URLs)
+          ctx.fillStyle = pal.eyebrow;
+          ctx.font = '700 26px ui-monospace, "Cascadia Code", monospace';
+          ctx.fillText("✨  MADE WITH SPARKLES · 2027  ✨", CARD_WIDTH / 2, CARD_HEIGHT - 115);
+
+          return shareCardCanvas;
+        }
+
+        function pregenerateShareCard() {
+          if (!currentName || lastQuoteIndex < 0) {
+            shareCardState = { key: "", blob: null, file: null, ready: false, pending: false };
+            return;
+          }
+          const quote = QUOTES[lastQuoteIndex];
+          const key = currentTheme + "|" + currentName + "|" + lastQuoteIndex;
+          if (shareCardState.key === key && shareCardState.ready) return;
+
+          drawWishCardCanvas(currentName, quote, currentTheme);
+          const filename = "happy-new-year-2027-" + slugifyFilename(currentName) + ".png";
+          shareCardState = { key: key, blob: null, file: null, ready: false, pending: true };
+
+          if (shareCardCanvas && typeof shareCardCanvas.toBlob === "function") {
+            shareCardCanvas.toBlob(
+              function (blob) {
+                if (shareCardState.key !== key) return;
+                let file = null;
+                if (blob && typeof File === "function") {
+                  try {
+                    file = new File([blob], filename, { type: "image/png" });
+                  } catch (_e) {
+                    file = null;
+                  }
+                }
+                shareCardState = {
+                  key: key,
+                  blob: blob || null,
+                  file: file,
+                  ready: Boolean(blob),
+                  pending: false
+                };
+              },
+              "image/png",
+              0.92
+            );
+          }
+        }
+
+        function downloadBlob(blob, filename) {
+          if (!blob || !window.URL || typeof window.URL.createObjectURL !== "function") return false;
+          const objectUrl = window.URL.createObjectURL(blob);
+          const anchor = document.createElement("a");
+          anchor.href = objectUrl;
+          anchor.download = filename;
+          anchor.rel = "noopener";
+          anchor.style.display = "none";
+          document.body.appendChild(anchor);
+          anchor.click();
+          document.body.removeChild(anchor);
+          setTimeout(function () {
+            window.URL.revokeObjectURL(objectUrl);
+          }, 1500);
+          return true;
+        }
 
         function applyTheme(themeKey, options) {
           const opts = options || {};
@@ -2218,13 +2843,15 @@
           if (opts.persist !== false) {
             try {
               window.localStorage.setItem(THEME_STORAGE_KEY, next);
-            } catch (_e) {
-              // Storage unavailable
-            }
+            } catch (_e) {}
           }
 
           if (opts.updateUrl !== false) {
-            setUrlState(currentName, next);
+            setUrlState(currentName, next, lastQuoteIndex);
+          }
+
+          if (currentName && lastQuoteIndex >= 0) {
+            pregenerateShareCard();
           }
 
           if (typeof fireworks !== "undefined" && fireworks.setPalette) {
@@ -2243,7 +2870,7 @@
           toastRegion.classList.add("is-visible");
           toastTimer = setTimeout(function () {
             toastRegion.classList.remove("is-visible");
-          }, durationMs || 2600);
+          }, durationMs || 2800);
         }
 
         function updateCharCount() {
@@ -2251,27 +2878,39 @@
           charCount.textContent = len + "/" + MAX_NAME_LENGTH;
         }
 
-        function applyQuote(animate) {
-          const nextIdx = pickNextQuoteIndex(lastQuoteIndex, QUOTES.length);
-          lastQuoteIndex = nextIdx;
-          const quote = QUOTES[nextIdx];
-          if (animate && !reducedMotionQuery.matches) {
-            wishQuoteEl.classList.add("is-swapping");
-            setTimeout(function () {
-              wishQuoteEl.textContent = quote;
-              wishQuoteEl.classList.remove("is-swapping");
-            }, 150);
-          } else {
-            wishQuoteEl.textContent = quote;
-          }
+        function setUrlState(name, theme, quoteIndex) {
+          try {
+            const nextUrl = buildShareUrl(name, window.location.href, theme || currentTheme, quoteIndex);
+            window.history.replaceState({}, "", nextUrl);
+          } catch (_err) {}
         }
 
-        function setUrlState(name, theme) {
-          try {
-            const nextUrl = buildShareUrl(name, window.location.href, theme || currentTheme);
-            window.history.replaceState({}, "", nextUrl);
-          } catch (_err) {
-            // Safe ignore in restricted contexts
+        function applyQuote(animate, forcedIndex) {
+          if (quoteSwapTimer) {
+            clearTimeout(quoteSwapTimer);
+            quoteSwapTimer = null;
+          }
+          const validForced = parseQuoteIndex(forcedIndex, QUOTES.length);
+          const nextIdx =
+            validForced >= 0 ? validForced : pickNextQuoteIndex(lastQuoteIndex, QUOTES.length);
+          lastQuoteIndex = nextIdx;
+          const quote = QUOTES[nextIdx];
+
+          if (currentName) {
+            setUrlState(currentName, currentTheme, lastQuoteIndex);
+            pregenerateShareCard();
+          }
+
+          if (animate && !reducedMotionQuery.matches) {
+            wishQuoteEl.classList.add("is-swapping");
+            quoteSwapTimer = setTimeout(function () {
+              wishQuoteEl.textContent = quote;
+              wishQuoteEl.classList.remove("is-swapping");
+              quoteSwapTimer = null;
+            }, 140);
+          } else {
+            wishQuoteEl.textContent = quote;
+            wishQuoteEl.classList.remove("is-swapping");
           }
         }
 
@@ -2287,10 +2926,9 @@
           shareFallback.hidden = true;
           formError.textContent = "";
 
-          applyQuote(false);
-          setUrlState(safeName, currentTheme);
+          applyQuote(false, opts.quoteIndex);
+          setUrlState(safeName, currentTheme, lastQuoteIndex);
 
-          // Smooth view transition (skip on direct ?name= link arrival)
           startScreen.hidden = true;
           wishScreen.hidden = false;
           const wishHeadingEl = document.getElementById("wish-heading");
@@ -2317,7 +2955,6 @@
             }
           }
 
-          // Move focus politely to wish heading for screen readers
           if (wishHeadingEl) {
             wishHeadingEl.setAttribute("tabindex", "-1");
             wishHeadingEl.focus({ preventScroll: true });
@@ -2325,12 +2962,18 @@
         }
 
         function showStartScreen() {
+          if (quoteSwapTimer) {
+            clearTimeout(quoteSwapTimer);
+            quoteSwapTimer = null;
+          }
           currentName = "";
+          lastQuoteIndex = -1;
+          shareCardState = { key: "", blob: null, file: null, ready: false, pending: false };
           document.title = "Happy New Year 2027 Wish Maker";
           document.body.setAttribute("data-screen", "start");
           shareFallback.hidden = true;
           formError.textContent = "";
-          setUrlState("", currentTheme);
+          setUrlState("", currentTheme, -1);
 
           wishScreen.hidden = true;
           startScreen.hidden = false;
@@ -2368,18 +3011,52 @@
           return ok;
         }
 
-        async function handleShare() {
-          const shareUrl = buildShareUrl(currentName, window.location.href, currentTheme);
-          const shareData = {
-            title: "Happy New Year, " + currentName + " 2027!",
-            text: "Happy New Year, " + currentName + " 2027! " + wishQuoteEl.textContent,
-            url: shareUrl
-          };
-
-          if (navigator.share) {
+        async function copyShareUrl(shareUrl) {
+          if (navigator.clipboard && window.isSecureContext) {
             try {
-              await navigator.share(shareData);
-              showToast("Wish shared! Happy New Year 2027 🎉");
+              await navigator.clipboard.writeText(shareUrl);
+              return true;
+            } catch (_err) {
+              // Fall through to execCommand fallback
+            }
+          }
+          return copyTextFallback(shareUrl);
+        }
+
+        async function handleShare() {
+          const shareUrl = buildShareUrl(currentName, window.location.href, currentTheme, lastQuoteIndex);
+          const quoteText = lastQuoteIndex >= 0 ? QUOTES[lastQuoteIndex] : wishQuoteEl.textContent;
+          const filename = "happy-new-year-2027-" + slugifyFilename(currentName) + ".png";
+
+          // Ensure canvas has current wish rendered immediately
+          const expectedKey = currentTheme + "|" + currentName + "|" + lastQuoteIndex;
+          if (shareCardState.key !== expectedKey) {
+            pregenerateShareCard();
+          }
+
+          const readyFile = shareCardState.key === expectedKey ? shareCardState.file : null;
+          const canShareFiles =
+            Boolean(readyFile) &&
+            typeof navigator.share === "function" &&
+            typeof navigator.canShare === "function" &&
+            (function () {
+              try {
+                return navigator.canShare({ files: [readyFile] });
+              } catch (_e) {
+                return false;
+              }
+            })();
+
+          // Call Web Share API directly inside the click gesture with pre-generated file
+          if (canShareFiles) {
+            try {
+              await navigator.share({
+                title: "Happy New Year, " + currentName + " 2027!",
+                text: "Happy New Year, " + currentName + " 2027! " + quoteText + "\n" + shareUrl,
+                url: shareUrl,
+                files: [readyFile]
+              });
+              showToast("Wish card shared! Happy New Year 2027 🎉");
               return;
             } catch (err) {
               if (err && err.name === "AbortError") {
@@ -2388,28 +3065,104 @@
             }
           }
 
-          let copied = false;
-          if (navigator.clipboard && window.isSecureContext) {
-            try {
-              await navigator.clipboard.writeText(shareUrl);
-              copied = true;
-            } catch (_err) {
-              copied = false;
+          // Fallback when file sharing isn't supported: download PNG + copy link
+          let downloaded = false;
+          if (shareCardState.key === expectedKey && shareCardState.blob) {
+            downloaded = downloadBlob(shareCardState.blob, filename);
+          } else if (shareCardCanvas && typeof shareCardCanvas.toBlob === "function") {
+            drawWishCardCanvas(currentName, quoteText, currentTheme);
+            const fallbackBlob = await new Promise(function (resolve) {
+              shareCardCanvas.toBlob(resolve, "image/png", 0.92);
+            });
+            if (fallbackBlob) {
+              downloaded = downloadBlob(fallbackBlob, filename);
             }
           }
-          if (!copied) {
-            copied = copyTextFallback(shareUrl);
-          }
+
+          const copied = await copyShareUrl(shareUrl);
 
           if (copied) {
             shareFallback.hidden = true;
-            showToast("Link copied! Send it to " + currentName + " 🎉");
+            showToast(
+              downloaded
+                ? "Card saved & link copied for " + currentName + " 🎉"
+                : "Link copied! Send it to " + currentName + " 🎉",
+              3200
+            );
           } else {
             shareUrlInput.value = shareUrl;
             shareFallback.hidden = false;
             shareUrlInput.focus();
             shareUrlInput.select();
-            showToast("Copy the link below to share 🎉");
+            showToast(
+              downloaded
+                ? "Card saved! Copy the link below to share 🎉"
+                : "Copy the link below to share 🎉",
+              3200
+            );
+          }
+        }
+
+        function revealFortune() {
+          const nextIdx = pickNextQuoteIndex(lastFortuneIndex, FORTUNES.length);
+          lastFortuneIndex = nextIdx;
+          fortuneBox.textContent = FORTUNES[nextIdx];
+          fortuneBox.hidden = false;
+          if (!reducedMotionQuery.matches) {
+            fortuneBox.classList.remove("is-popping");
+            void fortuneBox.offsetWidth;
+            fortuneBox.classList.add("is-popping");
+          }
+          retroAudio.playSfx("fortune");
+          const rect = fortuneBtn.getBoundingClientRect();
+          fireworks.spawnSparks(rect.left + rect.width / 2, rect.top + rect.height / 2, 18);
+        }
+
+        // Countdown ticker + automatic midnight fireworks show at 12:00
+        function updateCountdown() {
+          const state = getCountdownState(new Date());
+          countdownLabel.textContent = state.label;
+          countdownTime.textContent = state.display;
+          countdownStrip.classList.toggle("is-midnight", state.isMidnight);
+
+          // Trigger grand fireworks finale once when crossing midnight
+          if (
+            lastMidnightTargetKey &&
+            lastMidnightTargetKey !== state.targetKey &&
+            state.targetKey.indexOf("arrived") !== -1 &&
+            midnightCelebratedKey !== state.targetKey
+          ) {
+            midnightCelebratedKey = state.targetKey;
+            fireworks.midnightFinale();
+            retroAudio.playSfx("wish");
+            showToast("🎆 HAPPY NEW YEAR 2027! 🎆", 4500);
+          }
+          lastMidnightTargetKey = state.targetKey;
+        }
+
+        function startTimers() {
+          if (countdownInterval) clearInterval(countdownInterval);
+          if (counterInterval) clearInterval(counterInterval);
+          updateCountdown();
+          countdownInterval = setInterval(function () {
+            if (!document.hidden) updateCountdown();
+          }, 1000);
+          counterInterval = setInterval(function () {
+            if (!document.hidden) {
+              counterValue += 1;
+              renderCounter();
+            }
+          }, 4200);
+        }
+
+        function stopTimers() {
+          if (countdownInterval) {
+            clearInterval(countdownInterval);
+            countdownInterval = null;
+          }
+          if (counterInterval) {
+            clearInterval(counterInterval);
+            counterInterval = null;
           }
         }
 
@@ -2455,6 +3208,8 @@
           updateCharCount();
           showStartScreen();
         });
+
+        fortuneBtn.addEventListener("click", revealFortune);
 
         // Parody ads interactions
         function updateRestoreAdsButton() {
@@ -2515,18 +3270,14 @@
           });
         }
 
-        // Fake visitor counter gently ticks upward
+        // Fake visitor counter
         function renderCounter() {
           const padded = String(counterValue).padStart(8, "0");
           visitorCounterEl.textContent = padded.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         }
         renderCounter();
-        setInterval(function () {
-          counterValue += 1;
-          renderCounter();
-        }, 4200);
 
-        // Smooth 60fps Fireworks & Sparkles Canvas Engine
+        // Smooth 60fps Fireworks & Sparkles Canvas Engine (phone-tuned)
         const fireworks = (function () {
           const canvas = document.getElementById("fx-canvas");
           const ctx = canvas.getContext("2d");
@@ -2535,7 +3286,7 @@
           let width = window.innerWidth;
           let height = window.innerHeight;
           let isMobile = width < 768;
-          let maxParticles = isMobile ? 95 : 220;
+          let maxParticles = isMobile ? 80 : 210;
           let dpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2);
           let rafId = null;
           let ambientTimer = 0;
@@ -2554,29 +3305,29 @@
 
           function buildBackdropStars() {
             stars.length = 0;
-            const count = isMobile ? 42 : 90;
+            const count = isMobile ? 36 : 86;
             for (let i = 0; i < count; i += 1) {
               stars.push({
                 x: Math.random() * width,
                 y: Math.random() * height,
-                r: rand(0.6, 1.8),
+                r: rand(0.6, 1.7),
                 a: rand(0.25, 0.85),
                 phase: rand(0, Math.PI * 2),
-                speed: rand(0.6, 1.8)
+                speed: rand(0.6, 1.7)
               });
             }
           }
 
           function buildAmbientSparkles() {
             ambientSparkles.length = 0;
-            const count = isMobile ? 12 : 24;
+            const count = isMobile ? 10 : 22;
             for (let i = 0; i < count; i += 1) {
               ambientSparkles.push({
                 x: Math.random() * width,
                 y: Math.random() * height,
-                vy: rand(-0.35, -0.12),
-                vx: rand(-0.18, 0.18),
-                size: rand(1.4, 3.1),
+                vy: rand(-0.34, -0.12),
+                vx: rand(-0.16, 0.16),
+                size: rand(1.4, 3.0),
                 color: pickColor(),
                 phase: rand(0, Math.PI * 2)
               });
@@ -2587,7 +3338,7 @@
             width = window.innerWidth;
             height = window.innerHeight;
             isMobile = width < 768;
-            maxParticles = isMobile ? 95 : 220;
+            maxParticles = isMobile ? 80 : 210;
             dpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2);
             canvas.width = Math.round(width * dpr);
             canvas.height = Math.round(height * dpr);
@@ -2620,17 +3371,17 @@
 
           function spawnSparks(x, y, count) {
             if (reducedMotionQuery.matches) return;
-            const amount = Math.min(count || 14, isMobile ? 14 : 24);
+            const amount = Math.min(count || 12, isMobile ? 12 : 22);
             for (let i = 0; i < amount; i += 1) {
               const angle = rand(0, Math.PI * 2);
-              const speed = rand(1.2, 4.6);
+              const speed = rand(1.2, 4.5);
               addParticle(
                 x,
                 y,
                 Math.cos(angle) * speed,
                 Math.sin(angle) * speed - 0.5,
-                rand(1.6, 3.2),
-                rand(0.45, 0.9),
+                rand(1.5, 3.1),
+                rand(0.45, 0.85),
                 pickColor(),
                 0.09
               );
@@ -2641,17 +3392,17 @@
             if (reducedMotionQuery.matches) return;
             const primary = pickColor();
             const secondary = pickColor();
-            const count = Math.min(burstCount || (isMobile ? 28 : 48), maxParticles);
+            const count = Math.min(burstCount || (isMobile ? 24 : 44), maxParticles);
             for (let i = 0; i < count; i += 1) {
               const angle = (Math.PI * 2 * i) / count + rand(-0.1, 0.1);
-              const speed = rand(2.2, isMobile ? 5.2 : 6.8);
+              const speed = rand(2.2, isMobile ? 5.0 : 6.6);
               addParticle(
                 x,
                 y,
                 Math.cos(angle) * speed,
                 Math.sin(angle) * speed,
-                rand(1.8, 3.6),
-                rand(0.85, 1.45),
+                rand(1.8, 3.4),
+                rand(0.85, 1.4),
                 i % 3 === 0 ? secondary : primary,
                 0.055
               );
@@ -2665,23 +3416,40 @@
             }
             const bursts = isMobile
               ? [
-                  [0.25, 0.25, 26],
-                  [0.75, 0.28, 26],
-                  [0.5, 0.2, 32]
+                  [0.25, 0.25, 24],
+                  [0.75, 0.28, 24],
+                  [0.5, 0.2, 28]
                 ]
               : [
-                  [0.24, 0.26, 42],
-                  [0.76, 0.26, 42],
-                  [0.5, 0.2, 52],
-                  [0.36, 0.42, 32],
-                  [0.64, 0.42, 32]
+                  [0.24, 0.26, 40],
+                  [0.76, 0.26, 40],
+                  [0.5, 0.2, 48],
+                  [0.36, 0.42, 30],
+                  [0.64, 0.42, 30]
                 ];
 
             bursts.forEach(function (cfg, idx) {
               setTimeout(function () {
-                spawnFirework(width * cfg[0], height * cfg[1], cfg[2]);
+                if (!document.hidden) {
+                  spawnFirework(width * cfg[0], height * cfg[1], cfg[2]);
+                }
               }, idx * 200);
             });
+          }
+
+          function midnightFinale() {
+            if (reducedMotionQuery.matches) {
+              drawStaticFrame();
+              return;
+            }
+            const waves = isMobile ? 3 : 4;
+            for (let w = 0; w < waves; w += 1) {
+              setTimeout(function () {
+                if (document.hidden) return;
+                spawnFirework(rand(width * 0.16, width * 0.44), rand(height * 0.14, height * 0.36), isMobile ? 24 : 40);
+                spawnFirework(rand(width * 0.56, width * 0.84), rand(height * 0.14, height * 0.36), isMobile ? 24 : 40);
+              }, w * 650);
+            }
           }
 
           function drawStaticFrame() {
@@ -2708,13 +3476,16 @@
           let lastTime = performance.now();
 
           function tick(now) {
+            if (document.hidden || reducedMotionQuery.matches) {
+              rafId = null;
+              return;
+            }
             const dt = Math.min((now - lastTime) / 1000, 0.05);
             lastTime = now;
             const t = now * 0.001;
 
             ctx.clearRect(0, 0, width, height);
 
-            // Twinkling backdrop stars
             for (let i = 0; i < stars.length; i += 1) {
               const s = stars[i];
               const twinkle = 0.55 + 0.45 * Math.sin(t * s.speed + s.phase);
@@ -2725,7 +3496,6 @@
               ctx.fill();
             }
 
-            // Gentle floating ambient sparkles
             for (let j = 0; j < ambientSparkles.length; j += 1) {
               const sp = ambientSparkles[j];
               sp.y += sp.vy * (dt * 60);
@@ -2744,17 +3514,19 @@
               ctx.fill();
             }
 
-            // Occasional gentle sky burst on wish screen
             if (document.body.getAttribute("data-screen") === "wish") {
               ambientTimer += dt;
-              const interval = isMobile ? 3.2 : 2.3;
+              const interval = isMobile ? 3.5 : 2.5;
               if (ambientTimer >= interval) {
                 ambientTimer = 0;
-                spawnFirework(rand(width * 0.16, width * 0.84), rand(height * 0.14, height * 0.42), isMobile ? 22 : 34);
+                spawnFirework(
+                  rand(width * 0.16, width * 0.84),
+                  rand(height * 0.14, height * 0.42),
+                  isMobile ? 20 : 32
+                );
               }
             }
 
-            // Active firework & tap spark particles
             for (let k = particles.length - 1; k >= 0; k -= 1) {
               const p = particles[k];
               p.life -= dt;
@@ -2784,19 +3556,26 @@
               drawStaticFrame();
               return;
             }
+            if (document.hidden) return;
             if (rafId) cancelAnimationFrame(rafId);
             lastTime = performance.now();
             rafId = requestAnimationFrame(tick);
           }
 
+          function pause() {
+            if (rafId) {
+              cancelAnimationFrame(rafId);
+              rafId = null;
+            }
+          }
+
           window.addEventListener("resize", resize);
           if (typeof reducedMotionQuery.addEventListener === "function") {
             reducedMotionQuery.addEventListener("change", function () {
-              if (reducedMotionQuery.matches && rafId) {
-                cancelAnimationFrame(rafId);
-                rafId = null;
+              if (reducedMotionQuery.matches) {
+                pause();
                 drawStaticFrame();
-              } else if (!reducedMotionQuery.matches && !rafId) {
+              } else if (!document.hidden && !rafId) {
                 start();
               }
             });
@@ -2816,22 +3595,36 @@
 
           return {
             start: start,
+            pause: pause,
             spawnSparks: spawnSparks,
             bigCelebration: bigCelebration,
+            midnightFinale: midnightFinale,
             setPalette: setPalette
           };
         })();
 
+        // Pause canvas, intervals, and audio when tab is hidden
+        document.addEventListener("visibilitychange", function () {
+          retroAudio.handleVisibility();
+          if (document.hidden) {
+            fireworks.pause();
+            stopTimers();
+          } else {
+            fireworks.start();
+            startTimers();
+          }
+        });
+
         // Spark burst wherever user taps/clicks
         document.addEventListener("pointerdown", function (event) {
-          fireworks.spawnSparks(event.clientX, event.clientY, 14);
+          fireworks.spawnSparks(event.clientX, event.clientY, 12);
         });
 
         // Boot
         fireworks.start();
+        startTimers();
         updateCharCount();
 
-        // Check URL ?name=...&theme=... or saved theme on arrival
         const params = new URLSearchParams(window.location.search);
         let savedTheme = "";
         try {
@@ -2843,10 +3636,15 @@
         applyTheme(initialTheme, { persist: false, updateUrl: false, spark: false });
 
         const initialName = sanitizeName(params.get("name") || "");
+        const initialQuoteIndex = parseQuoteIndex(params.get("q"), QUOTES.length);
         if (initialName) {
           nameInput.value = initialName;
           updateCharCount();
-          showWishScreen(initialName, { celebrate: true, skipEnter: true });
+          showWishScreen(initialName, {
+            celebrate: true,
+            skipEnter: true,
+            quoteIndex: initialQuoteIndex
+          });
         }
       })();
     </script>
