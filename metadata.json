@@ -1,0 +1,6 @@
+{
+  "name": "Happy New Year 2027 Wish Maker",
+  "description": "A delightfully chaotic 2018-inspired Happy New Year 2027 wishing page with parody pop-up ads, fireworks, 48 quotes, and shareable ?name= links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
