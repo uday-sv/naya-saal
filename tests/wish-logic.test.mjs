@@ -217,6 +217,8 @@ test("includes autoplay-safe 8-bit Web Audio, minimal README.md, and GitHub Page
   assert.match(html, /playSfx\("close"\)/);
 
   const readme = fs.readFileSync(path.resolve(process.cwd(), "README.md"), "utf8");
+  assert.ok(fs.existsSync(path.resolve(process.cwd(), "logo.svg")), "logo.svg should exist");
+  assert.match(readme, /src="logo\.svg"/);
   assert.match(readme, /https:\/\/uday-sv\.github\.io\/naya-saal\//);
   assert.match(readme, /Open the wish ✨/);
   const bullets = readme.match(/^- /gm) || [];
@@ -224,6 +226,16 @@ test("includes autoplay-safe 8-bit Web Audio, minimal README.md, and GitHub Page
 
   const workflow = fs.readFileSync(path.resolve(process.cwd(), ".github/workflows/deploy.yml"), "utf8");
   assert.match(workflow, /branches:\s*\["main"\]/);
+  assert.match(workflow, /contents:\s*read/);
+  assert.match(workflow, /pages:\s*write/);
+  assert.match(workflow, /id-token:\s*write/);
+  assert.match(workflow, /^\s*verify:/m);
+  assert.match(workflow, /^\s*deploy:/m);
+  assert.match(workflow, /needs:\s*verify/);
+  assert.match(workflow, /cp index\.html _site\/index\.html/);
+  assert.match(workflow, /touch _site\/\.nojekyll/);
+  assert.match(workflow, /path:\s*"_site"/);
+  assert.doesNotMatch(workflow, /enablement:\s*true/);
   assert.match(workflow, /actions\/checkout@v4/);
   assert.match(workflow, /actions\/configure-pages@v5/);
   assert.match(workflow, /actions\/upload-pages-artifact@v3/);
